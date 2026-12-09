@@ -90,6 +90,17 @@ the file, review the preview, then confirm:
 Importing needs the small Python API, so run the app with `npm run dev` or
 `python scripts/server.py`.
 
+## Live site
+
+The collection is published with GitHub Pages at
+<https://lashul.github.io/recipe-box/>. Every push to `main` builds the frontend
+and deploys it through `.github/workflows/deploy.yml`.
+
+The hosted copy is static: browsing, search, split view, ingredient links and
+Export work, but Add recipe, Import and Remove need the local Python API and are
+unavailable there. To update the hosted recipes, change them locally, commit the
+refreshed JSON and images, and push.
+
 ## Refresh the recipe data
 
 The source folder defaults to `G:\My Drive\recipes`. Override it with the
