@@ -1,0 +1,21 @@
+# Dependencies
+frontend/node_modules/
+
+# Built site
+frontend/dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Extraction cache and logs
+data/cache/
+data/build.log
+
+# Local environment and editor files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.swp

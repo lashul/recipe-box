@@ -1,0 +1,105 @@
+{
+ "generatedAt": "2026-12-06T21:13:57Z",
+ "count": 2,
+ "recipes": [
+  {
+   "id": "1024103-roast-tarragon-cognac-chicken",
+   "title": "Roast Tarragon-Cognac Chicken",
+   "slug": "roast-tarragon-cognac-chicken",
+   "category": "main",
+   "description": "The sophisticated, French flavors of brandy, butter and tarragon season this golden-skinned roast chicken, adding panache to what is otherwise an easy and straightforward recipe, adapted from Christiane Baumgartner via her daughter, Florence Chapgier, a reader. Serve it with mashed potatoes or polenta, a soft bed to absorb all the heady, buttery juices. And if you’re not a tarragon fan, fresh thyme makes an excellent, milder substitute. Melissa Clark",
+   "authors": [
+    "Melissa Clark"
+   ],
+   "image": "images/1024103-roast-tarragon-cognac-chicken.jpg",
+   "imageRemote": "https://static01.nyt.com/images/2023/04/12/multimedia/06apperex-chicken-bvfl/05apperex-chicken-bvfl-videoSixteenByNineJumbo1600.jpg",
+   "totalMinutes": 150,
+   "totalTime": "2 hr 30 min",
+   "prepMinutes": 5,
+   "cookMinutes": 145,
+   "yield": "4 servings",
+   "ingredients": [
+    "1 (4-pound) whole chicken",
+    "2 teaspoons coarse gray sea salt or 2 ½ teaspoons kosher salt (such as Diamond Crystal)",
+    "6 tablespoons unsalted butter, softened",
+    "1 bunch fresh tarragon, leaves and tender stems coarsely chopped (about ¾ cup)",
+    "2 tablespoons Cognac",
+    "1 teaspoon freshly ground black pepper"
+   ],
+   "instructions": [
+    "Pat the chicken dry and salt the bird inside and out. Transfer to a plate or baking dish, preferably on a rack, and refrigerate uncovered for at least 1 hour or overnight.",
+    "When ready to cook the chicken, heat the oven to 400 degrees.",
+    "In a small bowl, combine butter, tarragon, 1 tablespoon Cognac and the pepper. Rub mixture inside the chicken cavity and over and under the chicken skin.",
+    "Place chicken on a rimmed sheet pan or in a large, ovenproof skillet. Roast, breast side up, until the skin is golden and crisp, and the juices run clear when you insert a fork in the thickest part of the thigh (165 degrees), about 1 hour.",
+    "Turn off the oven — don’t skip this step, or the Cognac may overheat and catch fire — and transfer the pan with the chicken to the stovetop. Pour the remaining 1 tablespoon Cognac over the bird and baste with some of the buttery pan juices. Immediately return the chicken to the turned-off oven and let rest there for 10 minutes before carving and serving."
+   ],
+   "keywords": [
+    "Cognac",
+    "Five Ingredient",
+    "Tarragon",
+    "Whole Chicken"
+   ],
+   "tags": [
+    "Added by you"
+   ],
+   "cuisine": "French",
+   "rating": 4,
+   "ratingCount": 1296,
+   "sourceUrl": "https://cooking.nytimes.com/recipes/1024103-roast-tarragon-cognac-chicken",
+   "sourceFiles": [],
+   "match": "user",
+   "addedAt": "2026-12-06T19:31:42Z",
+   "userAdded": true
+  },
+  {
+   "id": "homemade-belgian-waffle-recipe",
+   "title": "Homemade Belgian Waffle",
+   "slug": "homemade-belgian-waffle",
+   "category": "main",
+   "description": "This Homemade Belgian Waffle Recipe is easy and makes delicious, authentic, Belgian waffles! These waffles are perfectly crisp and golden on the outside while being light and fluffy on the inside!",
+   "authors": [],
+   "image": "images/homemade-belgian-waffle-recipe.jpg",
+   "imageRemote": "https://thesaltymarshmallow.com/wp-content/uploads/2018/08/belgian-waffles1.jpg",
+   "totalMinutes": 35,
+   "totalTime": "35 min",
+   "prepMinutes": 15,
+   "cookMinutes": 20,
+   "yield": "8",
+   "ingredients": [
+    "2 1/4 Cups All Purpose Flour",
+    "1 Tablespoon Baking Powder",
+    "3 Tablespoons Sugar",
+    "1/2 Teaspoon Salt",
+    "1 Teaspoon Cinnamon",
+    "2 Large Eggs (Separated)",
+    "1/2 Cup Vegetable Oil",
+    "2 Cups Milk",
+    "1 Teaspoon Vanilla Extract"
+   ],
+   "instructions": [
+    "Preheat your waffle iron, spray with non stick cooking spray and set aside.",
+    "In a large bowl whisk together the flour, baking powder, sugar, salt, and cinnamon.",
+    "In a medium bowl beat the egg whites with a hand mixer until stiff peaks form. Set aside.",
+    "In a separate medium bowl mix together the egg yolks, vegetable oil, milk, and vanilla extract.",
+    "Add the egg yolk mixture to the dry ingredients and mix well.",
+    "Fold in the egg whites.",
+    "Pour the batter onto your hot waffle iron and cook according to manufacturer's directions**",
+    "Serve immediately with butter, syrup, powdered sugar or any other favorite toppings."
+   ],
+   "keywords": [],
+   "tags": [
+    "Added by you",
+    "Breakfast",
+    "Top rated"
+   ],
+   "cuisine": "American",
+   "rating": 5,
+   "ratingCount": 2459,
+   "sourceUrl": "https://thesaltymarshmallow.com/homemade-belgian-waffle-recipe/",
+   "sourceFiles": [],
+   "match": "user",
+   "addedAt": "2026-12-05T19:46:37Z",
+   "userAdded": true
+  }
+ ]
+}

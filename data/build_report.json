@@ -1,0 +1,842 @@
+[
+ {
+  "file": "1013201-yakitori-chicken-with-ginger-garlic-and-soy-sauce.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Yakitori Chicken With Ginger, Garlic and Soy Sauce"
+ },
+ {
+  "file": "1013482-evelyn-sharpes-french-chocolate-cake.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Evelyn Sharpe's French Chocolate Cake"
+ },
+ {
+  "file": "1014419-chocolate-whiskey-cake.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Chocolate Whiskey Cake"
+ },
+ {
+  "file": "1016158-indian-spiced-tomato-and-egg-casserole.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Indian-Spiced Tomato and Egg Casserole"
+ },
+ {
+  "file": "1017198-dark-chocolate-pudding.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Dark Chocolate Pudding"
+ },
+ {
+  "file": "1017244-roasted-salmon-glazed-with-brown-sugar-and-mustard.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Roasted Salmon Glazed With Brown Sugar and Mustard"
+ },
+ {
+  "file": "1017409-waffles.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Waffles"
+ },
+ {
+  "file": "1018118-grilled-roast-chicken-with-spinach-ricotta-crostini.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Grilled Roast Chicken With Spinach-Ricotta Crostini"
+ },
+ {
+  "file": "1018763-grilled-soy-basted-chicken-thighs-with-spicy-cashews.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Grilled Soy-Basted Chicken Thighs With Spicy Cashews"
+ },
+ {
+  "file": "1018918-classic-beef-brisket-with-caramelized-onions.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Classic Beef Brisket With Caramelized Onions"
+ },
+ {
+  "file": "1019120-bacon-egg-and-cheese-breakfast-casserole.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Bacon, Egg and Cheese Breakfast Casserole"
+ },
+ {
+  "file": "1019152-salted-chocolate-chunk-shortbread-cookies.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Salted Chocolate Chunk Shortbread Cookies"
+ },
+ {
+  "file": "1019180-b-j-denniss-okra-stir-fry-with-rice.html",
+  "status": "ok",
+  "match": "html",
+  "title": "B.J. Dennis’s Okra Stir-Fry With Rice"
+ },
+ {
+  "file": "1019209-perfect-hash-browns.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Perfect Hash Browns"
+ },
+ {
+  "file": "1019242-lemon-sweet-rolls-with-cream-cheese-icing.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Lemon Sweet Rolls With Cream Cheese Icing"
+ },
+ {
+  "file": "1019593-baked-apple-cider-doughnuts(2).htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Baked Apple Cider Doughnuts"
+ },
+ {
+  "file": "1019644-pumpkin-ginger-oat-scones.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Pumpkin-Ginger Oat Scones"
+ },
+ {
+  "file": "1019769-crustless-egg-and-cheese-quiche.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Crustless Egg and Cheese Quiche"
+ },
+ {
+  "file": "1019957-chocolate-lava-cake-for-two.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Chocolate Lava Cake for Two"
+ },
+ {
+  "file": "1019977-whipped-cream-scones-with-chocolate-and-cherries.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Whipped Cream Scones With Chocolate and Cherries"
+ },
+ {
+  "file": "1020038-beignets.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Beignets"
+ },
+ {
+  "file": "1020143-zucchini-and-egg-tart-with-fresh-herbs.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Zucchini and Egg Tart With Fresh Herbs"
+ },
+ {
+  "file": "1020394-summer-pudding-with-blackberries-and-peaches.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Summer Pudding With Blackberries and Peaches"
+ },
+ {
+  "file": "1021131-crispy-sour-cream-and-onion-chicken(2).htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Crispy Sour Cream and Onion Chicken"
+ },
+ {
+  "file": "1021131-crispy-sour-cream-and-onion-chicken(3).htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Crispy Sour Cream and Onion Chicken"
+ },
+ {
+  "file": "1021131-crispy-sour-cream-and-onion-chicken.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Crispy Sour Cream and Onion Chicken"
+ },
+ {
+  "file": "1021252-heirloom-tomato-tart.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Heirloom Tomato Tart"
+ },
+ {
+  "file": "1021408-sheet-pan-chicken-with-roasted-plums-and-onions.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Sheet-Pan Chicken With Roasted Plums and Onions"
+ },
+ {
+  "file": "1021456-lowcountry-okra-soup.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Lowcountry Okra Soup"
+ },
+ {
+  "file": "1021523-buttermilk-brined-roast-turkey.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Buttermilk-Brined Roast Turkey"
+ },
+ {
+  "file": "1021561-tuna-salad-sandwich-julia-child-style.html",
+  "status": "ok",
+  "match": "html",
+  "title": "Tuna-Salad Sandwich, Julia Child Style"
+ },
+ {
+  "file": "1021682-pure-potato-latkes.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Pure Potato Latkes"
+ },
+ {
+  "file": "1021761-dulce-de-leche-chocoflan.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Dulce de Leche Chocoflan"
+ },
+ {
+  "file": "1022003-coconut-pound-cake.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Coconut Pound Cake"
+ },
+ {
+  "file": "1022165-lambrusco-spritz.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Lambrusco Spritz"
+ },
+ {
+  "file": "1022310-joojeh-kabab-ba-holu-saffron-chicken-kababs-with-peaches.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Joojeh Kabab ba Holu (Saffron Chicken Kababs With Peaches)"
+ },
+ {
+  "file": "1022337-spicy-citrus-skirt-steak.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Spicy Citrus Skirt Steak"
+ },
+ {
+  "file": "1022375-blueberry-syrup.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Blueberry Syrup"
+ },
+ {
+  "file": "1022384-steak-marinade.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Steak Marinade"
+ },
+ {
+  "file": "1022610-miso-maple-loaf.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Miso-Maple Loaf Cake"
+ },
+ {
+  "file": "6500-chicken-thighs-with-cumin-cayenne-and-citrus.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "Chicken Thighs With Cumin, Cayenne and Citrus"
+ },
+ {
+  "file": "8753-the-silver-palates-chocolate-cake.htm",
+  "status": "ok",
+  "match": "html",
+  "title": "The Silver Palate’s Chocolate Cake"
+ },
+ {
+  "file": "Baked Chicken Thighs (Crispy and Juicy!) _ Downshiftology.pdf",
+  "status": "ok",
+  "match": "external",
+  "title": "Crispy Baked Chicken Thighs",
+  "url": "https://downshiftology.com/recipes/crispy-baked-chicken-thighs/"
+ },
+ {
+  "file": "Baked Fish and Chips Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Baked Fish and Chips",
+  "url": "https://cooking.nytimes.com/recipes/1018023-baked-fish-and-chips"
+ },
+ {
+  "file": "Blackberry Fool Recipe - NYT Cooking.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Blackberry Fool",
+  "url": "https://cooking.nytimes.com/recipes/1022353-blackberry-fool"
+ },
+ {
+  "file": "Blackberry Napoleon With Lemon Cream Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Blackberry Napoleon With Lemon Cream",
+  "url": "https://cooking.nytimes.com/recipes/787251800-blackberry-napoleon-with-lemon-cream"
+ },
+ {
+  "file": "Cassoulet-Style Lamb Shanks and Beans Recipe - NYT Cooking.pdf",
+  "status": "ok",
+  "match": "explicit-url",
+  "title": "Cassoulet-Style Lamb Shanks and Beans",
+  "url": "https://cooking.nytimes.com/recipes/1023725-cassoulet-style-lamb-shanks-and-beans"
+ },
+ {
+  "file": "Chicken and Dumplings Recipe - NYT Cooking.pdf",
+  "status": "ok",
+  "match": "canonical-url",
+  "title": "Chicken and Dumplings",
+  "url": "https://cooking.nytimes.com/recipes/1019108-chicken-and-dumplings"
+ },
+ {
+  "file": "Chicken Katsu Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Chicken Katsu",
+  "url": "https://cooking.nytimes.com/recipes/1021957-chicken-katsu"
+ },
+ {
+  "file": "Chocolate Guinness Cake Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Chocolate Guinness Cake",
+  "url": "https://cooking.nytimes.com/recipes/1875-chocolate-guinness-cake"
+ },
+ {
+  "file": "cooking-nytimes-com-recipes-1017337-classic-tuna-salad-sandwich_action=click&mod.pdf",
+  "status": "ok",
+  "match": "canonical-url",
+  "title": "Classic Tuna Salad Sandwich",
+  "url": "https://cooking.nytimes.com/recipes/1017337-classic-tuna-salad-sandwich"
+ },
+ {
+  "file": "cooking-nytimes-com-recipes-1020268-vietnamese-iced-coffee_action=click&module=G.pdf",
+  "status": "ok",
+  "match": "canonical-url",
+  "title": "Vietnamese Iced Coffee",
+  "url": "https://cooking.nytimes.com/recipes/1020268-vietnamese-iced-coffee"
+ },
+ {
+  "file": "cooking-nytimes-com-recipes-1020932-frozen-irish-coffee_action=click&module=Glob.pdf",
+  "status": "ok",
+  "match": "canonical-url",
+  "title": "Frozen Irish Coffee",
+  "url": "https://cooking.nytimes.com/recipes/1020932-frozen-irish-coffee"
+ },
+ {
+  "file": "cooking-nytimes-com-recipes-1020936-nomad-espresso-martini_action=click&module=G (1).pdf",
+  "status": "ok",
+  "match": "canonical-url",
+  "title": "NoMad Espresso Martini",
+  "url": "https://cooking.nytimes.com/recipes/1020936-nomad-espresso-martini"
+ },
+ {
+  "file": "cooking-nytimes-com-recipes-1020936-nomad-espresso-martini_action=click&module=G.pdf",
+  "status": "ok",
+  "match": "canonical-url",
+  "title": "NoMad Espresso Martini",
+  "url": "https://cooking.nytimes.com/recipes/1020936-nomad-espresso-martini"
+ },
+ {
+  "file": "cooking-nytimes-com-recipes-1022003-coconut-pound-cake.pdf",
+  "status": "ok",
+  "match": "canonical-url",
+  "title": "Coconut Pound Cake",
+  "url": "https://cooking.nytimes.com/recipes/1022003-coconut-pound-cake"
+ },
+ {
+  "file": "cooking-nytimes-com-recipes-1023120-the-garibaldi.pdf",
+  "status": "ok",
+  "match": "canonical-url",
+  "title": "The Garibaldi",
+  "url": "https://cooking.nytimes.com/recipes/1023120-the-garibaldi"
+ },
+ {
+  "file": "cooking-nytimes-com-recipes-1023293-pan-fried-okra.pdf",
+  "status": "ok",
+  "match": "canonical-url",
+  "title": "Pan-Fried Okra",
+  "url": "https://cooking.nytimes.com/recipes/1023293-pan-fried-okra"
+ },
+ {
+  "file": "cooking-nytimes-com-recipes-1023331-oklahoma-onion-burgers.pdf",
+  "status": "ok",
+  "match": "canonical-url",
+  "title": "Oklahoma Onion Burgers",
+  "url": "https://cooking.nytimes.com/recipes/1023331-oklahoma-onion-burgers"
+ },
+ {
+  "file": "cooking-nytimes-com-recipes-12348-joan-nathans-matzo-ball-soup_action=click&modu.pdf",
+  "status": "ok",
+  "match": "canonical-url",
+  "title": "Joan Nathan’s Matzo Ball Soup",
+  "url": "https://cooking.nytimes.com/recipes/12348-joan-nathans-matzo-ball-soup"
+ },
+ {
+  "file": "cooking.nytimes.com (1).pdf",
+  "status": "ok",
+  "match": "explicit-url",
+  "title": "Chicken Milanese With Tomato, Mozzarella and Basil Salad",
+  "url": "https://cooking.nytimes.com/recipes/1019346-chicken-milanese-with-tomato-mozzarella-and-basil-salad"
+ },
+ {
+  "file": "cooking.nytimes.com (10).pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Classic Caprese Salad",
+  "url": "https://cooking.nytimes.com/recipes/1018849-classic-caprese-salad"
+ },
+ {
+  "file": "cooking.nytimes.com (11).pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Tuna Melt",
+  "url": "https://cooking.nytimes.com/recipes/1021806-tuna-melt"
+ },
+ {
+  "file": "cooking.nytimes.com (12).pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Bean and Cheese Burritos",
+  "url": "https://cooking.nytimes.com/recipes/1022532-bean-and-cheese-burritos"
+ },
+ {
+  "file": "cooking.nytimes.com (13).pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Garlic Bread",
+  "url": "https://cooking.nytimes.com/recipes/1019684-garlic-bread"
+ },
+ {
+  "file": "cooking.nytimes.com (14).pdf",
+  "status": "ok",
+  "match": "explicit-url",
+  "title": "Skillet Chicken With Black Beans, Rice and Chiles",
+  "url": "https://cooking.nytimes.com/recipes/1020457-skillet-chicken-with-black-beans-rice-and-chiles"
+ },
+ {
+  "file": "cooking.nytimes.com (16).pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Baked Apple Cider Doughnuts",
+  "url": "https://cooking.nytimes.com/recipes/1019593-baked-apple-cider-doughnuts"
+ },
+ {
+  "file": "cooking.nytimes.com (19).pdf",
+  "status": "ok",
+  "match": "explicit-url",
+  "title": "Olive Oil-Fried Egg",
+  "url": "https://cooking.nytimes.com/recipes/1022800-olive-oil-fried-egg"
+ },
+ {
+  "file": "cooking.nytimes.com (2).pdf",
+  "status": "ok",
+  "match": "explicit-url",
+  "title": "Original Plum Torte",
+  "url": "https://cooking.nytimes.com/recipes/3783-original-plum-torte"
+ },
+ {
+  "file": "cooking.nytimes.com (20).pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Chocolate Self-Saucing Cake",
+  "url": "https://cooking.nytimes.com/recipes/1023485-chocolate-self-saucing-cake"
+ },
+ {
+  "file": "cooking.nytimes.com (21).pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Best Tiramisù Recipe",
+  "url": "https://cooking.nytimes.com/recipes/1018684-classic-tiramisu"
+ },
+ {
+  "file": "cooking.nytimes.com (6).pdf",
+  "status": "ok",
+  "match": "explicit-url",
+  "title": "Cast-Iron Steak",
+  "url": "https://cooking.nytimes.com/recipes/1016334-cast-iron-steak"
+ },
+ {
+  "file": "cooking.nytimes.com (8).pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Perfect Buttermilk Pancakes",
+  "url": "https://cooking.nytimes.com/recipes/1018180-perfect-buttermilk-pancakes"
+ },
+ {
+  "file": "cooking.nytimes.com (9).pdf",
+  "status": "ok",
+  "match": "canonical-url",
+  "title": "Stir-Fried Brussels Sprouts",
+  "url": "https://cooking.nytimes.com/recipes/1022651-stir-fried-brussels-sprouts"
+ },
+ {
+  "file": "Craig Claiborne’s Smothered Chicken Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Craig Claiborne’s Smothered Chicken",
+  "url": "https://cooking.nytimes.com/recipes/1016832-craig-claibornes-smothered-chicken"
+ },
+ {
+  "file": "Cranberry Ricotta Cheesecake Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Cranberry Ricotta Cheesecake",
+  "url": "https://cooking.nytimes.com/recipes/1026049-cranberry-ricotta-cheesecake"
+ },
+ {
+  "file": "Creamy Tomato Sauce _ Martha Stewart.pdf",
+  "status": "ok",
+  "match": "external",
+  "title": "Creamy Tomato Sauce",
+  "url": "https://www.marthastewart.com/1554300/creamy-tomato-sauce"
+ },
+ {
+  "file": "Crispy Lemon Chicken Cutlets With Salmoriglio Sauce Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Crispy Lemon Chicken Cutlets With Salmoriglio Sauce",
+  "url": "https://cooking.nytimes.com/recipes/1023865-crispy-lemon-chicken-cutlets-with-salmoriglio-sauce"
+ },
+ {
+  "file": "Easy Yogurt Muffins Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Easy Yogurt Muffins",
+  "url": "https://cooking.nytimes.com/recipes/787075249-easy-yogurt-muffins"
+ },
+ {
+  "file": "Extra-Creamy Scrambled Eggs Recipe - NYT Cooking.pdf",
+  "status": "ok",
+  "match": "canonical-url",
+  "title": "Extra-Creamy Scrambled Eggs",
+  "url": "https://cooking.nytimes.com/recipes/1021931-extra-creamy-scrambled-eggs"
+ },
+ {
+  "file": "Extra-Creamy Scrambled Eggs Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Extra-Creamy Scrambled Eggs",
+  "url": "https://cooking.nytimes.com/recipes/1021931-extra-creamy-scrambled-eggs"
+ },
+ {
+  "file": "Firecracker Salmon 🧨 - GypsyPlate.pdf",
+  "status": "ok",
+  "match": "external",
+  "title": "Firecracker Salmon",
+  "url": "https://gypsyplate.com/firecracker-salmon/"
+ },
+ {
+  "file": "Furikake Tomato Sandwich Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Furikake Tomato Sandwich",
+  "url": "https://cooking.nytimes.com/recipes/1024442-furikake-tomato-sandwich"
+ },
+ {
+  "file": "Garlic Butter Shrimp Scampi - Cafe Delites.pdf",
+  "status": "ok",
+  "match": "external",
+  "title": "Garlic Butter Shrimp Scampi",
+  "url": "https://cafedelites.com/garlic-butter-shrimp-scampi/"
+ },
+ {
+  "file": "Gluten-Free Chocolate Chip Cookies.pdf",
+  "status": "ok",
+  "match": "explicit-url",
+  "title": "Gluten-Free Chocolate Chip Cookies",
+  "url": "https://cooking.nytimes.com/recipes/1026593-miso-chocolate-chip-cookies"
+ },
+ {
+  "file": "Grilled Chicken Skewers With Tarragon and Yogurt Recipe - NYT Cooking.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Grilled Chicken Skewers With Tarragon and Yogurt",
+  "url": "https://cooking.nytimes.com/recipes/1021082-grilled-chicken-skewers-with-tarragon-and-yogurt"
+ },
+ {
+  "file": "Heirloom Tomato Tart Recipe - NYT Cooking.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Heirloom Tomato Tart",
+  "url": "https://cooking.nytimes.com/recipes/1021252-heirloom-tomato-tart"
+ },
+ {
+  "file": "Hellbender’s Masa Pancakes Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Hellbender’s Masa Pancakes",
+  "url": "https://cooking.nytimes.com/recipes/1027006-hellbenders-masa-pancakes"
+ },
+ {
+  "file": "Homemade Protein Bars Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Homemade Protein Bars",
+  "url": "https://cooking.nytimes.com/recipes/1026978-homemade-protein-bars"
+ },
+ {
+  "file": "Honey-and-Soy-Glazed Chicken Thighs Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Honey-and-Soy-Glazed Chicken Thighs",
+  "url": "https://cooking.nytimes.com/recipes/1019804-honey-and-soy-glazed-chicken-thighs"
+ },
+ {
+  "file": "Hot-Mustard Grilled Chicken Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Hot-Mustard Grilled Chicken",
+  "url": "https://cooking.nytimes.com/recipes/1025770-hot-mustard-grilled-chicken"
+ },
+ {
+  "file": "Iced Einspänner Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Iced Einspänner",
+  "url": "https://cooking.nytimes.com/recipes/1022403-iced-einspanner"
+ },
+ {
+  "file": "Jordan Marsh’s Blueberry Muffins Recipe (with Video).pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Jordan Marsh’s Blueberry Muffins",
+  "url": "https://cooking.nytimes.com/recipes/2868-jordan-marshs-blueberry-muffins"
+ },
+ {
+  "file": "Marry Me Chicken Recipe (with Video).pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Marry Me Chicken",
+  "url": "https://cooking.nytimes.com/recipes/1024503-marry-me-chicken"
+ },
+ {
+  "file": "Microwave Chocolate Pudding Cake Recipe - NYT Cooking.pdf",
+  "status": "ok",
+  "match": "explicit-url",
+  "title": "Microwave Chocolate Pudding Cake",
+  "url": "https://cooking.nytimes.com/recipes/1024481-microwave-chocolate-pudding-cake"
+ },
+ {
+  "file": "Microwave Salmon Recipe - NYT Cooking.pdf",
+  "status": "ok",
+  "match": "explicit-url",
+  "title": "Microwave Salmon",
+  "url": "https://cooking.nytimes.com/recipes/1025042-microwave-salmon"
+ },
+ {
+  "file": "Microwave Sticky Toffee Pudding Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Microwave Sticky Toffee Pudding",
+  "url": "https://cooking.nytimes.com/recipes/1026585-microwave-sticky-toffee-pudding"
+ },
+ {
+  "file": "Midnight Pasta With Roasted Garlic, Olive Oil and Chile Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Midnight Pasta With Roasted Garlic, Olive Oil and Chile",
+  "url": "https://cooking.nytimes.com/recipes/1020668-midnight-pasta-with-roasted-garlic-olive-oil-and-chile"
+ },
+ {
+  "file": "No-Bake Mango Lime Cheesecake Recipe - NYT Cooking.pdf",
+  "status": "ok",
+  "match": "explicit-url",
+  "title": "No-Bake Mango Lime Cheesecake",
+  "url": "https://cooking.nytimes.com/recipes/1021843-no-bake-mango-lime-cheesecake"
+ },
+ {
+  "file": "No-Churn Olive Oil Ice Cream With Hot Fudge Recipe - NYT Cooking.pdf",
+  "status": "ok",
+  "match": "explicit-url",
+  "title": "No-Churn Olive Oil Ice Cream With Hot Fudge",
+  "url": "https://cooking.nytimes.com/recipes/1022955-no-churn-olive-oil-ice-cream-with-hot-fudge"
+ },
+ {
+  "file": "NYT Gnocchi.pdf",
+  "status": "ok",
+  "match": "explicit-url",
+  "title": "Crispy Gnocchi With Burst Tomatoes and Mozzarella",
+  "url": "https://cooking.nytimes.com/recipes/1022024-crispy-gnocchi-with-burst-tomatoes-and-mozzarella"
+ },
+ {
+  "file": "NYT Salmon.pdf",
+  "status": "ok",
+  "match": "explicit-url",
+  "title": "Spiced Salmon With Sugar Snap Peas and Red Onion",
+  "url": "https://cooking.nytimes.com/recipes/1022085-spiced-salmon-with-sugar-snap-peas-and-red-onion"
+ },
+ {
+  "file": "Old-Fashioned Beef Stew Recipe - NYT Cooking.pdf",
+  "status": "ok",
+  "match": "canonical-url",
+  "title": "Beef Stew",
+  "url": "https://cooking.nytimes.com/recipes/4735-old-fashioned-beef-stew"
+ },
+ {
+  "file": "One-Pot French Onion Soup With Porcini Mushrooms Recipe - NYT Cooking.pdf",
+  "status": "ok",
+  "match": "explicit-url",
+  "title": "One-Pot French Onion Soup With Porcini Mushrooms",
+  "url": "https://cooking.nytimes.com/recipes/1020128-one-pot-french-onion-soup-with-porcini-mushrooms"
+ },
+ {
+  "file": "One-Pot Roman Chicken Cacciatore With Potatoes Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "One-Pot Roman Chicken Cacciatore With Potatoes",
+  "url": "https://cooking.nytimes.com/recipes/1026287-one-pot-roman-chicken-cacciatore-with-potatoes"
+ },
+ {
+  "file": "Oreo Icebox Cake Recipe.pdf",
+  "status": "ok",
+  "match": "explicit-url",
+  "title": "Oreo Icebox Cake",
+  "url": "https://cooking.nytimes.com/recipes/1027123-cookies-and-cream-icebox-cake"
+ },
+ {
+  "file": "Parmesan-Crusted Chicken  Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Parmesan-Crusted Chicken",
+  "url": "https://cooking.nytimes.com/recipes/1025525-parmesan-crusted-chicken"
+ },
+ {
+  "file": "Pasta e Ceci (Italian Pasta and Chickpea Stew) Recipe - NYT Cooking.pdf",
+  "status": "ok",
+  "match": "explicit-url",
+  "title": "Pasta e Ceci (Italian Pasta and Chickpea Stew)",
+  "url": "https://cooking.nytimes.com/recipes/1020860-pasta-e-ceci-italian-pasta-and-chickpea-stew"
+ },
+ {
+  "file": "Pasta With Fresh Tomato Sauce Recipe.pdf",
+  "status": "ok",
+  "match": "explicit-url",
+  "title": "Pasta With Fresh Tomato Sauce",
+  "url": "https://cooking.nytimes.com/recipes/1013287-pasta-with-fresh-tomato-sauce"
+ },
+ {
+  "file": "Penne Alla Vodka Recipe - NYT Cooking.pdf",
+  "status": "ok",
+  "match": "canonical-url",
+  "title": "Penne Alla Vodka",
+  "url": "https://cooking.nytimes.com/recipes/9347-penne-alla-vodka"
+ },
+ {
+  "file": "Perfect Black and White Cookies Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Perfect Black and White Cookies",
+  "url": "https://cooking.nytimes.com/recipes/1020254-perfect-black-and-white-cookies"
+ },
+ {
+  "file": "Ponche Crème Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Ponche Crème",
+  "url": "https://cooking.nytimes.com/recipes/1026374-ponche-creme"
+ },
+ {
+  "file": "Red Lentil Soup With Lemon Recipe - NYT Cooking.pdf",
+  "status": "ok",
+  "match": "search:0.73",
+  "title": "Red Lentil Soup",
+  "url": "https://cooking.nytimes.com/recipes/1016062-red-lentil-soup"
+ },
+ {
+  "file": "Roasted Chicken Provençal Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Roasted Chicken Provençal",
+  "url": "https://cooking.nytimes.com/recipes/1017327-roasted-chicken-provencal"
+ },
+ {
+  "file": "Scrambled Eggs for a Crowd Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Scrambled Eggs for a Crowd",
+  "url": "https://cooking.nytimes.com/recipes/1026273-scrambled-eggs-for-a-crowd"
+ },
+ {
+  "file": "Sheet-Pan Chicken With Potatoes, Scallions and Capers Recipe - NYT Cooking.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Sheet-Pan Chicken With Potatoes, Scallions and Capers",
+  "url": "https://cooking.nytimes.com/recipes/1020456-sheet-pan-chicken-with-potatoes-scallions-and-capers"
+ },
+ {
+  "file": "Skillet Chicken With Tomatoes, Pancetta and Mozzarella Recipe - NYT Cooking.pdf",
+  "status": "ok",
+  "match": "explicit-url",
+  "title": "Skillet Chicken With Tomatoes, Pancetta and Mozzarella",
+  "url": "https://cooking.nytimes.com/recipes/1017910-skillet-chicken-with-tomatoes-pancetta-and-mozzarella"
+ },
+ {
+  "file": "Slow-Cooker Turkey Breast With Gravy.pdf",
+  "status": "ok",
+  "match": "search:0.93",
+  "title": "Slow-Cooker Turkey Breast With Gravy",
+  "url": "https://cooking.nytimes.com/recipes/1026214-slow-cooker-turkey-breast-with-lemon-garlic-gravy"
+ },
+ {
+  "file": "Smash Burgers Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Smash Burgers",
+  "url": "https://cooking.nytimes.com/recipes/1027099-smash-burgers"
+ },
+ {
+  "file": "Smothered Chicken Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Smothered Chicken",
+  "url": "https://cooking.nytimes.com/recipes/63-smothered-chicken"
+ },
+ {
+  "file": "Spinach and Gruyère Breakfast Casserole Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Spinach and Gruyère Breakfast Casserole",
+  "url": "https://cooking.nytimes.com/recipes/1024928-spinach-and-gruyere-breakfast-casserole"
+ },
+ {
+  "file": "Steak au Poivre for Two Recipe.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Steak au Poivre for Two",
+  "url": "https://cooking.nytimes.com/recipes/1026264-steak-au-poivre-for-two"
+ },
+ {
+  "file": "Szarlotka (Jewish Apple Pie)  Recipe.pdf",
+  "status": "ok",
+  "match": "search:0.91",
+  "title": "Szarlotka (Jewish Apple Cake)",
+  "url": "https://cooking.nytimes.com/recipes/1027547-szarlotka-jewish-apple-cake"
+ },
+ {
+  "file": "Thai Sweet Chili Chicken Buddha Bowls - Closet Cooking.pdf",
+  "status": "ok",
+  "match": "external",
+  "title": "Thai Sweet Chili Chicken Buddha Bowls",
+  "url": "https://www.closetcooking.com/thai-sweet-chili-chicken-buddha-bowls/"
+ },
+ {
+  "file": "The Only Ice Cream Recipe You’ll Ever Need (with Video).pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "The Only Ice Cream Recipe You’ll Ever Need",
+  "url": "https://cooking.nytimes.com/recipes/1016605-the-only-ice-cream-recipe-youll-ever-need"
+ },
+ {
+  "file": "Turkey Meatballs in Tomato Sauce Recipe - NYT Cooking.pdf",
+  "status": "ok",
+  "match": "search:1.00",
+  "title": "Turkey Meatballs in Tomato Sauce",
+  "url": "https://cooking.nytimes.com/recipes/1018723-turkey-meatballs-in-tomato-sauce"
+ }
+]
