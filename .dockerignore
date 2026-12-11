@@ -1,0 +1,12 @@
+.git
+.github
+.gitignore
+data/cache
+data/build.log
+frontend/node_modules
+frontend/dist
+state
+.env
+*.log
+**/__pycache__
+**/*.pyc

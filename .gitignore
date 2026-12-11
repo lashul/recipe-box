@@ -19,3 +19,6 @@ data/build.log
 .DS_Store
 Thumbs.db
 *.swp
+
+# Local deployment configuration (domain, credentials)
+deploy/Caddyfile

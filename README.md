@@ -101,6 +101,31 @@ Export work, but Add recipe, Import and Remove need the local Python API and are
 unavailable there. To update the hosted recipes, change them locally, commit the
 refreshed JSON and images, and push.
 
+## Host the full app with Docker
+
+The repository includes a multi-stage `Dockerfile`, a `compose.yaml`, and a
+Caddy template in `deploy/Caddyfile.example` for running the complete app
+(frontend + API) on a small VPS.
+
+1. Point a DNS record at the server and open ports 80 and 443.
+2. Copy the Caddy template and set your domain and email:
+
+   ```bash
+   cp deploy/Caddyfile.example deploy/Caddyfile
+   nano deploy/Caddyfile
+   ```
+
+3. Build and start both containers:
+
+   ```bash
+   docker compose up -d --build
+   ```
+
+Caddy obtains an HTTPS certificate automatically. The API and site share the
+same origin, so Add recipe, Import, and Remove work. Recipe state lives in the
+named volumes `recipe-box-data` and `recipe-box-public`; back both up. Add the
+optional `basic_auth` block in the Caddyfile to keep the site private.
+
 ## Refresh the recipe data
 
 The source folder defaults to `G:\My Drive\recipes`. Override it with the

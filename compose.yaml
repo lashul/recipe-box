@@ -1,0 +1,44 @@
+name: recipe-box
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: recipe-box:latest
+    restart: unless-stopped
+    volumes:
+      # Recipe records written by the API
+      - recipe_data:/app/data
+      # Live user recipes and cached photos
+      - recipe_public:/app/frontend/public
+    expose:
+      - "8000"
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - app
+
+volumes:
+  recipe_data:
+    name: recipe-box-data
+  recipe_public:
+    name: recipe-box-public
+  caddy_data:
+    name: recipe-box-caddy-data
+  caddy_config:
+    name: recipe-box-caddy-config
