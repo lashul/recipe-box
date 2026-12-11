@@ -7,6 +7,9 @@ services:
       dockerfile: Dockerfile
     image: recipe-box:local
     restart: unless-stopped
+    environment:
+      RECIPE_BOX_USER: ${RECIPE_BOX_USER:-recipe}
+      RECIPE_BOX_PASSWORD: ${RECIPE_BOX_PASSWORD:-}
     ports:
       # Always available on this PC, plus an optional extra address such as
       # the Tailscale IP in .env. Identical entries are merged by Compose.

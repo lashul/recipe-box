@@ -111,7 +111,8 @@ appear in `data/` and `frontend/public/` just like the normal local workflow.
 docker compose -f compose.local.yaml up -d --build
 ```
 
-Open <http://localhost:8000>. Stop it with:
+Open <http://localhost:8000>. If `RECIPE_BOX_PASSWORD` is set in `.env`, the
+browser prompts for the username and password. Stop it with:
 
 ```bash
 docker compose -f compose.local.yaml down
@@ -153,9 +154,41 @@ That serves `https://desktop-9j7mjg7.taild4094c.ts.net` to the tailnet only. At
 that point you can set `RECIPE_BOX_BIND=127.0.0.1` again; Serve proxies to the
 local port.
 
-To make the site public on the internet, Tailscale Funnel (`tailscale funnel
---bg 8000`) works, but the app has no login. Add authentication before exposing
-it publicly, especially because the collection contains copyrighted recipes.
+### Make it public with Funnel
+
+The app supports HTTP Basic authentication. Set credentials in `.env`
+(git-ignored) before exposing it:
+
+```bash
+RECIPE_BOX_USER=recipe
+RECIPE_BOX_PASSWORD=choose-a-long-password
+```
+
+Recreate the container so the environment takes effect:
+
+```bash
+docker compose -f compose.local.yaml up -d
+```
+
+Then expose it with Tailscale Funnel:
+
+```bash
+tailscale funnel --bg 8000
+```
+
+The public URL is the same MagicDNS name:
+
+```
+https://desktop-9j7mjg7.taild4094c.ts.net
+```
+
+Funnel is public on the internet, so the browser prompts for the username and
+password. Switch the port back to tailnet-only with `tailscale serve --bg 8000`,
+or turn it off with `tailscale funnel --https=443 off`.
+
+Funnel is in beta and subject to bandwidth limits. The collection contains
+copyrighted recipes and photos; anyone with the password can read them, so keep
+the credentials private.
 
 ## Host the full app with Docker
 
@@ -179,8 +212,9 @@ Caddy template in `deploy/Caddyfile.example` for running the complete app
 
 Caddy obtains an HTTPS certificate automatically. The API and site share the
 same origin, so Add recipe, Import, and Remove work. Recipe state lives in the
-named volumes `recipe-box-data` and `recipe-box-public`; back both up. Add the
-optional `basic_auth` block in the Caddyfile to keep the site private.
+named volumes `recipe-box-data` and `recipe-box-public`; back both up. Set
+`RECIPE_BOX_USER` and `RECIPE_BOX_PASSWORD` for the app's built-in Basic auth,
+or use the optional `basic_auth` block in the Caddyfile (not both).
 
 ## Refresh the recipe data
 

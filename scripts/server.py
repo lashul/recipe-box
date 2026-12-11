@@ -15,8 +15,11 @@ need for development.
 from __future__ import annotations
 
 import argparse
+import base64
+import hmac
 import ipaddress
 import json
+import os
 import re
 import socket
 import tempfile
@@ -36,6 +39,11 @@ import build_data as bd
 DATA_USER = bd.DATA_DIR / "user_recipes.json"
 PUBLIC_USER = bd.PUBLIC_DIR / "user-recipes.json"
 DIST_DIR = bd.ROOT / "frontend" / "dist"
+
+# Basic authentication. Set RECIPE_BOX_PASSWORD to turn it on; leave it empty
+# for local development.
+AUTH_USER = os.environ.get("RECIPE_BOX_USER", "recipe").strip()
+AUTH_PASSWORD = os.environ.get("RECIPE_BOX_PASSWORD", "")
 
 MAX_DOWNLOAD_BYTES = 12 * 1024 * 1024
 CATEGORY_LABELS = {
@@ -58,6 +66,33 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+
+@app.middleware("http")
+async def require_basic_auth(request: Request, call_next):
+    """Require HTTP Basic auth for the site and API when a password is set."""
+    if not AUTH_PASSWORD or request.method == "OPTIONS":
+        return await call_next(request)
+
+    authorization = request.headers.get("authorization", "")
+    if authorization.lower().startswith("basic "):
+        try:
+            decoded = base64.b64decode(authorization[6:]).decode("utf-8")
+        except (ValueError, UnicodeDecodeError):
+            decoded = ""
+        username, separator, password = decoded.partition(":")
+        if separator and hmac.compare_digest(
+            username.encode("utf-8"), AUTH_USER.encode("utf-8")
+        ) and hmac.compare_digest(
+            password.encode("utf-8"), AUTH_PASSWORD.encode("utf-8")
+        ):
+            return await call_next(request)
+
+    return JSONResponse(
+        {"detail": "Authentication required"},
+        status_code=401,
+        headers={"WWW-Authenticate": 'Basic realm="Recipe Box", charset="UTF-8"'},
+    )
 
 
 @app.exception_handler(RecipeError)

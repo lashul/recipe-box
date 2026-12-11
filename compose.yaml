@@ -7,6 +7,9 @@ services:
       dockerfile: Dockerfile
     image: recipe-box:latest
     restart: unless-stopped
+    environment:
+      RECIPE_BOX_USER: ${RECIPE_BOX_USER:-recipe}
+      RECIPE_BOX_PASSWORD: ${RECIPE_BOX_PASSWORD:-}
     volumes:
       # Recipe records written by the API
       - recipe_data:/app/data
