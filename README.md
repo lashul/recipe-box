@@ -117,8 +117,45 @@ Open <http://localhost:8000>. Stop it with:
 docker compose -f compose.local.yaml down
 ```
 
-To reach it from another device on your network, change the port mapping in
-`compose.local.yaml` from `127.0.0.1:8000:8000` to `8000:8000`.
+### Reach the app from other devices
+
+The published host address comes from `RECIPE_BOX_BIND` in a local `.env`
+(git-ignored). It defaults to `127.0.0.1` (this PC only), and the app is always
+available at `http://localhost:8000`. To reach it over Tailscale, put the PC's
+Tailscale address in `.env`:
+
+```bash
+RECIPE_BOX_BIND=100.98.219.121
+```
+
+Then restart and open the MagicDNS name from any device signed in to the same
+tailnet:
+
+```bash
+docker compose -f compose.local.yaml up -d
+```
+
+```
+http://desktop-9j7mjg7.taild4094c.ts.net:8000
+```
+
+Install Tailscale on the phone or laptop and sign in with the same account.
+Access stays private to that tailnet; nothing is exposed publicly.
+
+For HTTPS without the port number, enable Serve once in the Tailscale admin
+console, then run:
+
+```bash
+tailscale serve --bg 8000
+```
+
+That serves `https://desktop-9j7mjg7.taild4094c.ts.net` to the tailnet only. At
+that point you can set `RECIPE_BOX_BIND=127.0.0.1` again; Serve proxies to the
+local port.
+
+To make the site public on the internet, Tailscale Funnel (`tailscale funnel
+--bg 8000`) works, but the app has no login. Add authentication before exposing
+it publicly, especially because the collection contains copyrighted recipes.
 
 ## Host the full app with Docker
 
