@@ -1,0 +1,22 @@
+name: recipe-box-local
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: recipe-box:local
+    restart: unless-stopped
+    ports:
+      # Change to "8000:8000" to allow other devices on your LAN.
+      - "127.0.0.1:8000:8000"
+    volumes:
+      # Keep recipe records in the project working tree.
+      - ./data:/app/data
+      # Keep added recipes and photos in the project working tree.
+      - ./frontend/public:/app/frontend/public
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

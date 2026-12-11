@@ -101,6 +101,25 @@ Export work, but Add recipe, Import and Remove need the local Python API and are
 unavailable there. To update the hosted recipes, change them locally, commit the
 refreshed JSON and images, and push.
 
+## Run the full app locally with Docker
+
+`compose.local.yaml` runs the complete app — frontend and API — in one container,
+without Caddy. It uses the project folders directly, so added recipes and photos
+appear in `data/` and `frontend/public/` just like the normal local workflow.
+
+```bash
+docker compose -f compose.local.yaml up -d --build
+```
+
+Open <http://localhost:8000>. Stop it with:
+
+```bash
+docker compose -f compose.local.yaml down
+```
+
+To reach it from another device on your network, change the port mapping in
+`compose.local.yaml` from `127.0.0.1:8000:8000` to `8000:8000`.
+
 ## Host the full app with Docker
 
 The repository includes a multi-stage `Dockerfile`, a `compose.yaml`, and a
