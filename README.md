@@ -137,7 +137,7 @@ docker compose -f compose.local.yaml up -d
 ```
 
 ```
-http://desktop-9j7mjg7.taild4094c.ts.net:8000
+http://recipe-box.taild4094c.ts.net:8000
 ```
 
 Install Tailscale on the phone or laptop and sign in with the same account.
@@ -150,7 +150,7 @@ console, then run:
 tailscale serve --bg 8000
 ```
 
-That serves `https://desktop-9j7mjg7.taild4094c.ts.net` to the tailnet only. At
+That serves `https://recipe-box.taild4094c.ts.net` to the tailnet only. At
 that point you can set `RECIPE_BOX_BIND=127.0.0.1` again; Serve proxies to the
 local port.
 
@@ -179,8 +179,12 @@ tailscale funnel --bg 8000
 The public URL is the same MagicDNS name:
 
 ```
-https://desktop-9j7mjg7.taild4094c.ts.net
+https://recipe-box.taild4094c.ts.net
 ```
+
+The name comes from this PC's Tailscale machine name. Rename it with
+`tailscale set --hostname=recipe-box`, then reset Funnel so it uses the new
+name: `tailscale funnel reset` and `tailscale funnel --bg 8000`.
 
 Funnel is public on the internet, so the browser prompts for the username and
 password. Switch the port back to tailnet-only with `tailscale serve --bg 8000`,
